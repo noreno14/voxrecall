@@ -7,12 +7,13 @@ import {
   StyleSheet,
 } from "react-native";
 import { useSpeech } from "../hooks/useSpeech";
-import type { GradeResult } from "../lib/gradeRouter";
 import type { VerdictValue } from "../lib/store";
 import { testIDs } from "../lib/testIDs";
 
 interface AnswerCaptureProps {
-  onGrade: (transcript: string) => Promise<GradeResult>;
+  // AnswerCapture only triggers grading; the resulting verdict is owned by
+  // CardDeck via state, so this callback resolves with no value.
+  onGrade: (transcript: string) => Promise<void>;
   onSelfGrade: (verdict: VerdictValue) => void;
 }
 

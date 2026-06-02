@@ -2,12 +2,15 @@
 /**
  * ACCEPTANCE GATE for the data deliverable (not a unit test).
  * Validates the shipped cards.json against the contract the app depends on.
- * Run:  node acceptance/contract/cards_contract.mjs ./data/cards.json
+ * Run:  node acceptance/contract/cards_contract.mjs            (defaults to the bundled asset)
+ *   or: node acceptance/contract/cards_contract.mjs <path-to-cards.json>
  * Exit 0 = ship-able; exit 1 = blocked, with reasons.
  */
 import { readFileSync } from "node:fs";
 
-const path = process.argv[2] || "./data/cards.json";
+// The dataset ships as a bundled app asset at assets/data/cards.json.
+// (Earlier drafts kept it at ./data/cards.json; default to the shipped location.)
+const path = process.argv[2] || "assets/data/cards.json";
 const cards = JSON.parse(readFileSync(path, "utf8"));
 const MODES = new Set(["mcq_single", "mcq_multi", "open_single", "open_multi"]);
 const fail = [];

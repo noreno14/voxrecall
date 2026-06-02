@@ -21,25 +21,25 @@ export default function DeckScreen() {
   const [history, setHistory] = useState<Record<number, VerdictValue>>({});
   const judge = useJudge();
 
+  // Rebuild the deck from the full card set whenever the pathway changes, and
+  // feed the live attempt `history` to the orderer so Adaptive can actually
+  // float missed/partial cards forward (previously it always got `{}`).
   const handleModeChange = useCallback((newMode: PathwayMode) => {
     setMode(newMode);
-    setHistory({});
     if (newMode === "manual") {
       const topic = filter?.topic;
       setFilter(topic ? { topic } : undefined);
-      const reordered = orderCards(loadCards(), "manual", {}, topic ? { topic } : undefined);
-      setQueue(reordered);
+      setQueue(orderCards(allCards, "manual", history, topic ? { topic } : undefined));
     } else {
       setFilter(undefined);
-      setQueue((prev) => orderCards(prev, newMode, {}));
+      setQueue(orderCards(allCards, newMode, history));
     }
-  }, [filter]);
+  }, [filter, history, allCards]);
 
   const handleFilterChange = useCallback((newFilter?: { topic?: string }) => {
     setFilter(newFilter);
-    const reordered = orderCards(loadCards(), "manual", {}, newFilter);
-    setQueue(reordered);
-  }, []);
+    setQueue(orderCards(allCards, "manual", history, newFilter));
+  }, [history, allCards]);
 
   const handleGrade = useCallback(
     async (card: Card, transcript: string): Promise<GradeResult> => {
