@@ -109,6 +109,24 @@ maestro test acceptance/maestro/04_pathway_and_export.yaml
 
 ---
 
+## 6.5 Web preview (UI smoke-testing only — NOT the product)
+
+You can run the UI in a browser for quick iteration. The three iOS-only native
+modules are aliased to web shims (in `web-shims/`, wired up in `metro.config.js`
+for `platform === "web"` only — iOS/Android use the real modules):
+
+- `react-native-executorch` → returns a canned verdict (labelled "[Web-Demo]"); **real AI grading is iOS-only**
+- `expo-speech-recognition` → no-op; **type answers instead of speaking on web**
+- `expo-sqlite` → in-memory store (resets on reload)
+
+```bash
+npm install
+npx expo start --web          # or: npx expo export --platform web && npx serve dist
+```
+
+Use web to verify the deck, reveal, grade→verdict UI, progress chart, and the
+pathway picker. Use a real iPhone (above) to verify on-device AI grading + speech.
+
 ## 7. Troubleshooting
 
 - **`react-native-executorch@0.3.3` fails to compile natively against RN 0.76.**
