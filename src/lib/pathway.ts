@@ -50,7 +50,10 @@ export function requeueCard(
   if (mode === "default") {
     const idx = newQueue.findIndex((c) => c.yield <= card.yield);
     if (idx === -1) newQueue.push(card);
-    else newQueue.splice(idx, 0, card);
+    // Never re-insert at index 0: the just-swiped card must NOT reappear
+    // immediately — the user has to advance to the next card first. A
+    // re-queued top-yield card therefore comes back as the 2nd card.
+    else newQueue.splice(Math.max(1, idx), 0, card);
   } else if (mode === "adaptive") {
     const pos = Math.max(1, Math.floor(newQueue.length * 0.25));
     newQueue.splice(pos, 0, card);

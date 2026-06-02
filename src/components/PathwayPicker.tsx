@@ -34,9 +34,12 @@ export function PathwayPicker({
     (mode: PathwayMode) => {
       onModeChange(mode);
       if (mode !== "manual") {
+        // Default / Adaptive: nothing more to pick — close the menu.
         onFilterChange(undefined);
+        setIsOpen(false);
       }
-      setIsOpen(false);
+      // Manual: keep the menu open so the topic-filter list stays visible
+      // for the user to choose a topic (and so the deck-count badge shows).
     },
     [onModeChange, onFilterChange]
   );
@@ -44,6 +47,9 @@ export function PathwayPicker({
   const handleTopicSelect = useCallback(
     (topic: string) => {
       onFilterChange({ topic });
+      // Topic chosen — close the menu. The deck-count badge below the picker
+      // stays visible so the user (and the acceptance test) can see the count.
+      setIsOpen(false);
     },
     [onFilterChange]
   );
@@ -154,24 +160,21 @@ export function PathwayPicker({
                   );
                 })}
               </ScrollView>
-              {/* Deck count badge */}
-              {currentFilter?.topic && (
-                <View
-                  style={styles.deckCount}
-                  testID={deckCountId(
-                    countByTopic(
-                      cards,
-                      currentFilter.topic
-                    )
-                  )}
-                >
-                  <Text style={styles.deckCountText}>
-                    {countByTopic(cards, currentFilter.topic)} cards
-                  </Text>
-                </View>
-              )}
             </View>
           )}
+        </View>
+      )}
+
+      {/* Deck count badge — lives OUTSIDE the dropdown so it stays visible
+          after the menu closes on topic selection. */}
+      {currentMode === "manual" && currentFilter?.topic && (
+        <View
+          style={styles.deckCount}
+          testID={deckCountId(countByTopic(cards, currentFilter.topic))}
+        >
+          <Text style={styles.deckCountText}>
+            {countByTopic(cards, currentFilter.topic)} cards
+          </Text>
         </View>
       )}
     </View>
