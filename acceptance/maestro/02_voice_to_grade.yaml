@@ -1,0 +1,30 @@
+# Maestro flow — grade path WITHOUT real speech, using the editable-transcript seam.
+# Maestro cannot speak, so we exercise the on-device grader by typing a known answer
+# into the transcript field (the same field a learner uses to fix a misheard term),
+# then confirming. The on-device model runs for real on the device.
+# Run: maestro test acceptance/maestro/02_voice_to_grade.yaml
+appId: com.voxrecall.app
+env:
+  # A known open_single card and its reference answer (card #102).
+  KNOWN_ANSWER: "internukleäre Ophthalmoplegie"
+---
+- launchApp:
+    clearState: true
+# Open the answer capture UI. Releasing immediately yields an empty transcript
+# that we then fill via the edit seam — deterministic, no audio required.
+- longPressOn:
+    id: "speak-button"
+- tapOn:
+    id: "transcript-edit"
+- inputText: "${KNOWN_ANSWER}"
+- tapOn:
+    id: "confirm-button"
+# A verdict must appear quickly. For the reference answer we expect "correct".
+- extendedWaitUntil:
+    visible:
+      id: "verdict-badge"
+    timeout: 5000
+- assertVisible:
+    id: "verdict-correct"
+- assertVisible:
+    id: "verdict-hint"

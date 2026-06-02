@@ -1,0 +1,29 @@
+# Maestro flow — the always-available self-grade path.
+# Per spec, manual self-grade is present at all times so the loop never hard-depends
+# on the mic or the model. This flow proves it works as a first-class path.
+# Run: maestro test acceptance/maestro/03_self_grade_fallback.yaml
+appId: com.voxrecall.app
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "card-front"
+- tapOn:
+    id: "reveal-button"
+- assertVisible:
+    id: "card-back"
+# Self-grade controls are always rendered alongside the voice path.
+- assertVisible:
+    id: "selfgrade-got"
+- assertVisible:
+    id: "selfgrade-partly"
+- assertVisible:
+    id: "selfgrade-missed"
+- tapOn:
+    id: "selfgrade-partly"
+- swipe:
+    direction: RIGHT
+- assertVisible:
+    id: "card-front"            # advanced to next card; no crash, no block
+- assertVisible:
+    id: "session-progress"

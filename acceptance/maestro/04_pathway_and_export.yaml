@@ -1,0 +1,34 @@
+# Maestro flow — pathway switching (Manual topic filter) + export.
+# Run: maestro test acceptance/maestro/04_pathway_and_export.yaml
+appId: com.voxrecall.app
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: "pathway-picker"
+- tapOn:
+    id: "mode-manual"
+- tapOn:
+    id: "filter-topic-multiple-sklerose"
+- assertVisible:
+    id: "deck-count-35"          # Multiple Sklerose has exactly 35 cards
+- tapOn:
+    id: "card-front"
+- assertVisible:
+    text: ".*Sklerose.*|.*MS.*"   # topic label/context reflects the filter
+# Switch back to Default and confirm the highest-yield card returns to top.
+- tapOn:
+    id: "pathway-picker"
+- tapOn:
+    id: "mode-default"
+- assertVisible:
+    id: "yield-badge-4"
+# Analytics + export are reachable.
+- tapOn:
+    id: "tab-progress"
+- assertVisible:
+    id: "chart-accuracy"
+- tapOn:
+    id: "export-json-button"
+- assertVisible:
+    id: "export-success"

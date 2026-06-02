@@ -1,0 +1,28 @@
+# Maestro flow — deck smoke + reveal + swipe. No mic/model needed.
+# Run: maestro test acceptance/maestro/01_smoke_swipe.yaml
+appId: com.voxrecall.app
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "card-deck"
+- assertVisible:
+    id: "card-front"
+# The very first card is the highest-yield item (study order).
+- assertVisible:
+    id: "yield-badge-4"
+- tapOn:
+    id: "reveal-button"
+- assertVisible:
+    id: "card-back"
+# Clean data: a known cite artifact must never render.
+- assertNotVisible:
+    text: ".*\\[cite:.*"
+- tapOn:
+    id: "selfgrade-got"        # file via self-grade so the flow is mic-free
+- swipe:
+    direction: RIGHT
+- assertVisible:
+    id: "card-front"           # next card is now on top
+- assertVisible:
+    id: "session-progress"
