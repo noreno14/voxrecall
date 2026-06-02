@@ -30,7 +30,7 @@ export default function RootLayout() {
           options={{
             title: "Progress",
             tabBarLabel: "Progress",
-            tabBarTestID: "tab-progress",
+            tabBarButtonTestID: "tab-progress",
             tabBarIcon: ({ color }) => (
               <TabIcon label="📊" color={color} />
             ),
