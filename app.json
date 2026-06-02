@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "VoxRecall",
+    "slug": "voxrecall",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.voxrecall.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "VoxRecall needs the mic to hear your spoken answers.",
+        "NSSpeechRecognitionUsageDescription": "VoxRecall transcribes your answers on-device."
+      }
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "VoxRecall needs the mic to hear your spoken answers.",
+          "speechRecognitionPermission": "VoxRecall transcribes your answers on-device."
+        }
+      ],
+      "expo-asset"
+    ],
+    "newArchEnabled": true
+  }
+}

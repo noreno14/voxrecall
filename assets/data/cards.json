@@ -1,0 +1,3367 @@
+[
+  {
+    "id": 102,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "45-j. P., bekannter MS, mehrere Episoden mit Hemihypästhesie, Sehstörungen, Para-, Hemiparesen?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Internukleäre Ophthalmoplegie"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 4,
+    "lastSeen": "2020-02",
+    "examAppearances": [
+      "2007-07",
+      "2007-09",
+      "2010-07",
+      "02-2020"
+    ],
+    "citations": [
+      229
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 29,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "60-j. F.,seit 5 Jahren linksseitigen Hemiparkinsonsyndrom, rechtsseitig Bradykinese, Rigor rechts:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Hemiparkinson immer in die bilaterale Form übergeht"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 4,
+    "lastSeen": "2019-09",
+    "examAppearances": [
+      "2009-09",
+      "2012-06",
+      "2014-09",
+      "2019-09"
+    ],
+    "citations": [
+      71
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 27,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "64-j. P., links betontes Parkinsonsyndrom vom Rigor-Akinese Dominanztyp. Vor Diagnosestellung:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Längere Zeit wegen Rückenschmerzen behandelt wurde."
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 3,
+    "lastSeen": "2020-02",
+    "examAppearances": [
+      "2007-07",
+      "2007-09",
+      "2020-02"
+    ],
+    "citations": [
+      68
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 80,
+    "topic": "Morbus Wilson",
+    "type": "case_vignette",
+    "prompt": "34-j. F., Zitterns beider Hände, kein Rigor, keine Hypokinese. DD Laboruntersuchung:",
+    "answers": [
+      {
+        "key": "D",
+        "text": "Kupferstoffwechsel"
+      }
+    ],
+    "mode": "mcq_single",
+    "expectedCount": 1,
+    "yield": 3,
+    "lastSeen": "2018-11",
+    "examAppearances": [
+      "2010-07",
+      "2011-09",
+      "2018-11"
+    ],
+    "citations": [
+      176
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 25,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "64-j. P., gering 1. Ruhetremor, Hypokinese und Rigor?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Äquivalenztyp (die Symptome sind sehr stark eingeprägt)"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 3,
+    "lastSeen": "2017-09",
+    "examAppearances": [
+      "2010-07",
+      "2016-09",
+      "2017-09"
+    ],
+    "citations": [
+      65
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 53,
+    "topic": "Restless-Legs Syndrom",
+    "type": "conceptual_question",
+    "prompt": "Restless-Legs Syndrom?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Linderung durch Aktivität"
+      },
+      {
+        "key": null,
+        "text": "Bewegungsdrang mit sensiblen Missempfindungen"
+      },
+      {
+        "key": null,
+        "text": "Einschlafstörungen und Verstärkung der Symptome in der Nacht"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 3,
+    "lastSeen": "2016-09",
+    "examAppearances": [
+      "2012-06",
+      "2015-06",
+      "2016-09"
+    ],
+    "citations": [
+      113,
+      114,
+      115,
+      116
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 76,
+    "topic": "Essentiellen Tremor",
+    "type": "case_vignette",
+    "prompt": "64-j. F., Zitterns beider Hände, kein Rigor, keine Hypokinese. DD zur Laboruntersuchung:",
+    "answers": [
+      {
+        "key": "D",
+        "text": "Schilddrüsenhormone"
+      }
+    ],
+    "mode": "mcq_single",
+    "expectedCount": 1,
+    "yield": 3,
+    "lastSeen": "2016-07",
+    "examAppearances": [
+      "2008-07",
+      "2011-07",
+      "2016-07"
+    ],
+    "citations": [
+      167
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 82,
+    "topic": "Morbus Wilson",
+    "type": "conceptual_question",
+    "prompt": "Andere Frage: Kupfer: (DD)",
+    "answers": [
+      {
+        "key": null,
+        "text": "Verschütten Sie die Suppe, wenn Sie den Löffel zum Mund führen\""
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 3,
+    "lastSeen": "2016-07",
+    "examAppearances": [
+      "2008-07",
+      "2011-07",
+      "2016-07"
+    ],
+    "citations": [
+      180,
+      181
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 108,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Schubförmig Multiplen Sklerose?",
+    "answers": [
+      {
+        "key": null,
+        "text": "MR-Untersuchung"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 3,
+    "lastSeen": "2016-07",
+    "examAppearances": [
+      "2010-07",
+      "2011-07",
+      "2016-07"
+    ],
+    "citations": [
+      244,
+      245
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 18,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "75-j. F., V.a. Morbus Parkinson. Keine typische klinischen Zeichen?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Rezidivierende Stürze im ersten Jahr der Erkrankung"
+      },
+      {
+        "key": null,
+        "text": "Fehlhandlungen im Alltag und Vergesslichkeit"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 2,
+    "lastSeen": "2025-06",
+    "examAppearances": [
+      "2023-11",
+      "2025-06"
+    ],
+    "citations": [
+      47,
+      48
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 93,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "28-j. F., Symptome kompatibel mit Verdachtsdiagnose MS?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Einseitig gesteigerte Muskeleigenreflexe"
+      },
+      {
+        "key": "C",
+        "text": "Pallhypästhesie an der rechten unteren Extremität"
+      },
+      {
+        "key": "D",
+        "text": "Relative afferente Pupillenstörung"
+      }
+    ],
+    "mode": "mcq_multi",
+    "expectedCount": 3,
+    "yield": 2,
+    "lastSeen": "2025-06",
+    "examAppearances": [
+      "2023-11",
+      "2025-06"
+    ],
+    "citations": [
+      205,
+      206,
+      207,
+      208
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 1,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Ursache beim Parkinsonsyndrom:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Nervenzellen der nigro-striatalen Bahn zu Grunde gehen."
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2025-02",
+    "examAppearances": [
+      "2008-07",
+      "2025-02"
+    ],
+    "citations": [
+      5,
+      6
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 9,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Inzipienten Parkinsonsyndroms:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Mangelndes Mitbewegen der rechten OE beim Gehen"
+      },
+      {
+        "key": null,
+        "text": "Geringer Rigor der rechten OE bei kontralateraler Aktivierung"
+      },
+      {
+        "key": null,
+        "text": "Verlangsamung der komplexen Bewegungen (360° Drehung auf der Liege)"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 2,
+    "lastSeen": "2025-02",
+    "examAppearances": [
+      "2013-09",
+      "02-2025"
+    ],
+    "citations": [
+      23,
+      24
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 7,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Incipientes Parkinsonsyndrom?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Hypodiadochokinese rechts"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2024-11",
+    "examAppearances": [
+      "2021-09",
+      "11-2024"
+    ],
+    "citations": [
+      21
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 46,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "65-j. F., letzten 2 Jahren rezidivierend gestürzt, vertikale Blickparese, geringen bilateralen Rigor?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Progressive supranukleäre Paralyse"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2024-09",
+    "examAppearances": [
+      "2022-11",
+      "2024-09"
+    ],
+    "citations": [
+      101
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 56,
+    "topic": "Restless-Legs Syndrom",
+    "type": "case_vignette",
+    "prompt": "48-j. M., seit 1 Jahr nicht erholsamen Schlaf, Couch schläft, Beine ca. alle 20-30 Sekunden ruckartiq bewegen, im Schlaf tritt. Abends TV sitzend 2-3 Tagen pro Woche aufstehen, Küche und wieder zurück gehen, eigenartig juckend-drückendes Gefühl Beinen nicht ruhig sitzen. DD?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Restless Legs Syndrom mit periodischen Beinbewegungen im Schlaf"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2024-09",
+    "examAppearances": [
+      "2024-06",
+      "2024-09"
+    ],
+    "citations": [
+      121,
+      122,
+      123
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 104,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Neuritis nervi optici links?",
+    "answers": [
+      {
+        "key": null,
+        "text": "MRT Schädel + Myelon"
+      },
+      {
+        "key": null,
+        "text": "Visuell evozierte Potenziale (VEP)"
+      },
+      {
+        "key": null,
+        "text": "Lumbalpunktion"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 2,
+    "lastSeen": "2024-09",
+    "examAppearances": [
+      "2019-06",
+      "2024-09"
+    ],
+    "citations": [
+      233,
+      234,
+      235,
+      236
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 63,
+    "topic": "Restless-Legs Syndrom",
+    "type": "case_vignette",
+    "prompt": "Restless Legs Syndrom (RLS), seit 3 Jahren L-DOPA retard Tabletten?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Graduelles Ausschleichen von L-DOPA und Umstellung auf Pregabalin (Lyrica)"
+      },
+      {
+        "key": null,
+        "text": "Laborchemische Bestimmung von Ferritin, Transferrinsättigung, Holotranscobalamin, Folsäure, Kreatinin und Schilddrüsenparameter"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 2,
+    "lastSeen": "2024-06",
+    "examAppearances": [
+      "2021-11",
+      "2024-06"
+    ],
+    "citations": [
+      142,
+      143
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 77,
+    "topic": "Morbus Wilson",
+    "type": "case_vignette",
+    "prompt": "28-j. F., seit Jahr Leberzirrhose unklarer Genese, seit 3-4 Monaten Tremor Hände, Tremorfrequenz ca. 6/s., in Ruhe kein Tremor, Cousine 26 Jahre, auch Tremor, v. einige Wochen erhöhte Leberwerte?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Morbus Wilson"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2024-06",
+    "examAppearances": [
+      "2021-11",
+      "2024-06"
+    ],
+    "citations": [
+      168,
+      169,
+      170
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 89,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "28-j. F., Multiple Sklerose (MS) Erkrankun g fragen Sie wonach? Nach:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Vorangegangenen Episoden von Sehstörungen oder Paresen"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2023-09",
+    "examAppearances": [
+      "2012-06",
+      "2023-09"
+    ],
+    "citations": [
+      198
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 65,
+    "topic": "Essentiellen Tremor",
+    "type": "case_vignette",
+    "prompt": "59-j. F., Zittern\", hochfrequenten, symmetrischen Ruhe- und Intentionstremor an beiden Händen?",
+    "answers": [
+      {
+        "key": "B",
+        "text": "Essentieller Tremor"
+      }
+    ],
+    "mode": "mcq_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2022-11",
+    "examAppearances": [
+      "2019-09",
+      "2022-11"
+    ],
+    "citations": [
+      147
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 17,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Nicht typisch für M. Parkinson?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Faszikulationen"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2022-09",
+    "examAppearances": [
+      "2022-09",
+      "2007-07"
+    ],
+    "citations": [
+      46
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 105,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Multiple Sklerose?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Lumbalpunktion"
+      },
+      {
+        "key": null,
+        "text": "Optische Kohärenztomographie (OCT)"
+      },
+      {
+        "key": null,
+        "text": "Messung visuell evozierter Potenziale (VEP)"
+      },
+      {
+        "key": null,
+        "text": "Magnetresonanztomographie des Gehirns und des Rückenmarks"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 4,
+    "yield": 2,
+    "lastSeen": "2022-09",
+    "examAppearances": [
+      "2022-06",
+      "2022-09"
+    ],
+    "citations": [
+      237,
+      238,
+      239,
+      240
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 117,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "41-j. F., schubförmig MS, unter Intervalltherapie mit Beta-Interferon-Präparat seit Jahren subjektiv [beschwerdefreil. Wert Expanded Disability Status Scale (EDSS)?",
+    "answers": [
+      {
+        "key": null,
+        "text": "0 (EDSS) Schweregrad der Behinderung bei Multiple-Sklerose-Patienten zum Zeitpunkt der Erhebung"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2021-11",
+    "examAppearances": [
+      "2020-02",
+      "2021-11"
+    ],
+    "citations": [
+      265,
+      266
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 81,
+    "topic": "Morbus Wilson",
+    "type": "case_vignette",
+    "prompt": "40-j. P, seit ein Jahr Bewegungsarmut, Rigor link Handgelenk, Ruhetremor, Bradykinese, Hypomimie, Schädel-MRT: keine Auffälligkeiten. Untersuchungen?",
+    "answers": [
+      {
+        "key": null,
+        "text": "FP-CIT-SPECT (DAT-SPECT)"
+      },
+      {
+        "key": null,
+        "text": "Kupferbestimmung in Serum und 24h-Harn"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 2,
+    "lastSeen": "2021-06",
+    "examAppearances": [
+      "2020-02",
+      "2021-06"
+    ],
+    "citations": [
+      177,
+      178,
+      179
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 115,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Liquorbefunde Multipler Sklerose?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Positive oligoklonale Banden"
+      },
+      {
+        "key": null,
+        "text": "Intrathekale IgG Produktion"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 2,
+    "lastSeen": "2021-06",
+    "examAppearances": [
+      "2020-02",
+      "2021-06"
+    ],
+    "citations": [
+      261,
+      262,
+      263
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 43,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "70-j. P., Morbus Parkinson, seit 10 Jahren Levodopa-Therapie, wurmartige Bewegungen, kurzfristiq unterdrücken, immer wieder von selbst\" kommen?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Es handelt sich um Dyskinesien."
+      },
+      {
+        "key": null,
+        "text": "Es sind typische Nebenwirkungen einer langjährigen Levodopa-Therapie."
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 2,
+    "lastSeen": "2020-11",
+    "examAppearances": [
+      "2018-11",
+      "2020-11"
+    ],
+    "citations": [
+      93,
+      94
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 109,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Multiple Sklerose?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Lumbalpunktion"
+      },
+      {
+        "key": null,
+        "text": "Magnetresonanztomographie des Schädels"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 2,
+    "lastSeen": "2020-11",
+    "examAppearances": [
+      "2019-02",
+      "2020-11"
+    ],
+    "citations": [
+      246,
+      247,
+      248
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 20,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Morbus Parkinson, Parkingen beide Allele Mutation?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Mutationen in diesem Gen erklären nur geringe Anzahl aller Parkinsonfälle (<5%)."
+      },
+      {
+        "key": null,
+        "text": "Mutationen diesem Gen hohe Anzahl aller früh beginnenden rezessiv Parkinsonfälle (30-50%)."
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 2,
+    "lastSeen": "2020-02",
+    "examAppearances": [
+      "2014-09",
+      "2020-02"
+    ],
+    "citations": [
+      53,
+      54
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 21,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "2 Geschwister, 25 bzw. 30 Jahren Morbus Parkinson, Eltern gesund?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Es handelt sich wahrscheinlich um eine rezessive Form des M. Parkinson."
+      },
+      {
+        "key": null,
+        "text": "Rezessive Mutationen im Parkingen kommen als mögliche Ursache in Frage."
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 2,
+    "lastSeen": "2019-11",
+    "examAppearances": [
+      "2015-09",
+      "2019-11"
+    ],
+    "citations": [
+      55,
+      56,
+      57
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 86,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "V.a. Multiple-Sklerose:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Eine räumliche und zeitliche Dissemination von Herden"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2018-09",
+    "examAppearances": [
+      "2015-06",
+      "2018-09"
+    ],
+    "citations": [
+      191,
+      192,
+      193
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 36,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Parkinson-Syndrom:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Im B-CIT Spect eine Reduktion der dopaminergen Neurone"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2017-06",
+    "examAppearances": [
+      "2014-07",
+      "2017-06"
+    ],
+    "citations": [
+      80,
+      81
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 67,
+    "topic": "Essentiellen Tremor",
+    "type": "case_vignette",
+    "prompt": "67-j. P., Suppe mit Löffel nicht mehr essen?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Essentieller Tremor"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2016-09",
+    "examAppearances": [
+      "2014-07",
+      "2016-09"
+    ],
+    "citations": [
+      150
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 16,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Parkinson-Syndrom?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Reduziertes Mitschwingen des linken Arms beim Gehen"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2015-06",
+    "examAppearances": [
+      "2011-09",
+      "2015-06"
+    ],
+    "citations": [
+      44,
+      45
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 49,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Wirkungsverlust der Dopa-Therapie (wearing off) und Dyskinesien?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Psychose"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2014-09",
+    "examAppearances": [
+      "2009-06",
+      "2014-09"
+    ],
+    "citations": [
+      105
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 57,
+    "topic": "Restless-Legs Syndrom",
+    "type": "conceptual_question",
+    "prompt": "Keine Restless Legs Syndroms?",
+    "answers": [
+      {
+        "key": "D",
+        "text": "Kann durch Kupfermangel bedingt sein."
+      }
+    ],
+    "mode": "mcq_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2014-09",
+    "examAppearances": [
+      "2009-09",
+      "2014-09"
+    ],
+    "citations": [
+      124
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 71,
+    "topic": "Essentiellen Tremor",
+    "type": "case_vignette",
+    "prompt": "30-j. P, seit Jugend Tremor, Mutter litt an Tremor, Intensität des Tremors bei Vorträgen oder Firmenpräsentationen dadurch reduzieren, dass kurz davor ein Glas Sekt trinkt?",
+    "answers": [
+      {
+        "key": "B",
+        "text": "Benigner familiärer essentieller Tremor"
+      }
+    ],
+    "mode": "mcq_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2014-09",
+    "examAppearances": [
+      "2013-07",
+      "2014-09"
+    ],
+    "citations": [
+      155,
+      156
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 37,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "56-j. P., bilaterales Parkinsonsyndrom vom Rigor/Akinese Dominanztyp. Bestätigt durch:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Beta-CIT SPEСТ"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2014-07",
+    "examAppearances": [
+      "2009-09",
+      "2014-07"
+    ],
+    "citations": [
+      82
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 12,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Parkinson-Syndrom:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Rigor der betroffenen Halbseite"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2013-07",
+    "examAppearances": [
+      "2011-07",
+      "2013-07"
+    ],
+    "citations": [
+      30,
+      31
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 99,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "25-j. F., MS, n. fünften klinischen Schub, bilaterale Pyramidenzeichen, spastische Tetraparese mit Rechtsbetonung, Lhermitte-Zeichen auslösbar. Charakterisiert:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Bei passiven Kopfbewegungen n. vorne ein elektrisierendes Gefühl in beiden Armen verspürt wird."
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2013-07",
+    "examAppearances": [
+      "2011-09",
+      "2013-07"
+    ],
+    "citations": [
+      219,
+      220
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 11,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "63-j. P., Parkinsonsyndrom:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Rigor rechts bei kontralateraler Aktivierung"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2012-06",
+    "examAppearances": [
+      "2009-09",
+      "2012-06"
+    ],
+    "citations": [
+      29
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 120,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Bei akuten MS-Schub zu hochgradigen Paraparese. Als Schubtherapie:",
+    "answers": [
+      {
+        "key": null,
+        "text": "1 g Methylprednisolon i. v. über 5 Tage"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2012-06",
+    "examAppearances": [
+      "2009-09",
+      "2012-06"
+    ],
+    "citations": [
+      271
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 42,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Wichtigste Medikation beim Parkinson-Syndrom mit besten Wirkung auf die Hypo- bzw Akinese?",
+    "answers": [
+      {
+        "key": "E",
+        "text": "L-Dopa mit Decarboxylasehemmer"
+      }
+    ],
+    "mode": "mcq_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2011-07",
+    "examAppearances": [
+      "2008-07",
+      "2011-07"
+    ],
+    "citations": [
+      92
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 62,
+    "topic": "Restless-Legs Syndrom",
+    "type": "case_vignette",
+    "prompt": "45-j. F., Einschlafstörungen, abends unter Dysästhesien der Beine, halbe Nacht in Wohnung herumqehe, Beschwerden etwas lindere. Diagnose und Therapie:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Restless Legs Syndrom - Therapieversuch mit Dopamin-Agonist"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2011-07",
+    "examAppearances": [
+      "2007-07",
+      "2011-07"
+    ],
+    "citations": [
+      139,
+      140,
+      141
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 87,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Wie Multiple Sklerose entsteht?",
+    "answers": [
+      {
+        "key": "B",
+        "text": "Aktivierte T-Lymphozyten und Autoantikörper zur Zerstörung von Myelinscheiden führen"
+      }
+    ],
+    "mode": "mcq_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2009-06",
+    "examAppearances": [
+      "2007-09",
+      "2009-06"
+    ],
+    "citations": [
+      194,
+      195
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 88,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Multiple Sklerose (MS)?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Vorangegangene Episode von Sehstörungen"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2009-06",
+    "examAppearances": [
+      "2007-09",
+      "2009-06"
+    ],
+    "citations": [
+      196,
+      197
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 69,
+    "topic": "Essentiellen Tremor",
+    "type": "conceptual_question",
+    "prompt": "Essentiellen Tremor, fragen nach:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Der Familienanamnese."
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 2,
+    "lastSeen": "2007-09",
+    "examAppearances": [
+      "2007-07",
+      "2007-09"
+    ],
+    "citations": [
+      153
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 61,
+    "topic": "Restless-Legs Syndrom",
+    "type": "case_vignette",
+    "prompt": "28-j. P., episodisch, unkontrolliert Bewegungen seiner Beine während Schlafens und unangenehmen Ziehen in Beinen, abends besonders stark, Bewegung lindert Symptome vorübergehend. Ansätze zur Behandlung seiner Beschwerden geeignet?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Alpha-2-Delta-Liganden wie Pregabalin"
+      },
+      {
+        "key": null,
+        "text": "Dopaminagonisten wie Pramipexol"
+      },
+      {
+        "key": null,
+        "text": "Substitution bei Eisenmangel"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2025-06",
+    "examAppearances": [
+      "2025-06"
+    ],
+    "citations": [
+      135,
+      136,
+      137,
+      138
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 70,
+    "topic": "Essentiellen Tremor",
+    "type": "case_vignette",
+    "prompt": "23-j. Medizinstudent, 3 Tage vor großen Prüfung, beim Schreiben, Halten Stiftes oder Gabel Zittern?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Verstärkter physiologischer Tremor"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2025-06",
+    "examAppearances": [
+      "2025-06"
+    ],
+    "citations": [
+      154
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 40,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Therapie idiopathischen Parkinsonsyndroms?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Ropinirol"
+      },
+      {
+        "key": "C",
+        "text": "Rotigotin"
+      },
+      {
+        "key": "E",
+        "text": "L-Dopa + Decarboxylase-Hemmer"
+      }
+    ],
+    "mode": "mcq_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2024-09",
+    "examAppearances": [
+      "2024-09"
+    ],
+    "citations": [
+      87,
+      88,
+      89,
+      90
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 91,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "27-j. M., Diagnose: schubförmigen Multiplen Sklerose (RRMS)?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Halbseitige Lähmung"
+      },
+      {
+        "key": "E",
+        "text": "Sehstörung"
+      }
+    ],
+    "mode": "mcq_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2024-09",
+    "examAppearances": [
+      "2024-09"
+    ],
+    "citations": [
+      201,
+      202
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 45,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Indikationen für chirurgische Therapie idiopathischen Parkinsonsyndroms mittels tiefer Hirnstimulation des Nucleus subthalamicus (STN)?",
+    "answers": [
+      {
+        "key": "B",
+        "text": "Wirkungsfluktuationen der medikamentösen Therapie (häufige ON-OFF-Phasen)"
+      },
+      {
+        "key": "C",
+        "text": "Peak-Dose Dyskinesien durch die medikamentöse Therapie"
+      }
+    ],
+    "mode": "mcq_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2024-06",
+    "examAppearances": [
+      "2024-06"
+    ],
+    "citations": [
+      98,
+      99
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 103,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Multiple Sklerose?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Eine MRT des Schädels (Magnetresonanztomografie)"
+      },
+      {
+        "key": null,
+        "text": "Eine MRT der Halswirbelsäule (Magnetresonanztomografie)"
+      },
+      {
+        "key": null,
+        "text": "Eine Lumbalpunktion"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2024-06",
+    "examAppearances": [
+      "2024-06"
+    ],
+    "citations": [
+      230,
+      231,
+      232
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 8,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "Zittern recht Arm seit 2 Jahren. idiopathisches Parkinsonsyndrom (?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Tremor nur am rechten Arm und rechten Bein während der Untersuchung auftretend"
+      },
+      {
+        "key": null,
+        "text": "Langsame Progredienz des Tremors über 2 Jahre, zusätzlicher asymmetrischer Rigor in der klinischen Untersuchung"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2023-11",
+    "examAppearances": [
+      "2023-11"
+    ],
+    "citations": [
+      22
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 112,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "29-j. M, seit 2 Jahren (MS), Therapie mit Dimethylfumarat?",
+    "answers": [
+      {
+        "key": null,
+        "text": "MRT Kontrollen"
+      },
+      {
+        "key": null,
+        "text": "Regelmäßige klinische Kontrollen bei dem:der behandelnden Neurolog:in"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2023-11",
+    "examAppearances": [
+      "2023-11"
+    ],
+    "citations": [
+      255,
+      256
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 2,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Frühphase Morbus Parkinson?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Vermindertes Mitschwingen eines Armes beim Gehen"
+      },
+      {
+        "key": "C",
+        "text": "Geruchsstörung"
+      },
+      {
+        "key": "E",
+        "text": "Veränderung des Schriftbildes"
+      }
+    ],
+    "mode": "mcq_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2023-09",
+    "examAppearances": [
+      "2023-09"
+    ],
+    "citations": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 14,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Atypisches Parkinsonsyndrom?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Blickparese"
+      },
+      {
+        "key": null,
+        "text": "Rechtsbetonter Rigor"
+      },
+      {
+        "key": null,
+        "text": "Ataktischer Finger-Nase-Versuch"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2023-09",
+    "examAppearances": [
+      "2023-09"
+    ],
+    "citations": [
+      36,
+      37,
+      38,
+      39
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 39,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Bildfrage / po",
+    "answers": [
+      {
+        "key": null,
+        "text": "I-FP-CIT SPECT (DATSCAN), in dem sich Degeneration dopaminerger nigrostriataler Bahnen zeigt."
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2023-09",
+    "examAppearances": [
+      "2023-09"
+    ],
+    "citations": [
+      84,
+      85,
+      86
+    ],
+    "hasMedia": true,
+    "mediaUrl": null
+  },
+  {
+    "id": 92,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "35-j. P., vor 6 Jahren schubförmige MS, Punkte prioritär?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Inkontinenz"
+      },
+      {
+        "key": null,
+        "text": "Verkürzung der Gehstrecke"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2023-09",
+    "examAppearances": [
+      "2023-09"
+    ],
+    "citations": [
+      203,
+      204
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 110,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Multiplen Sklerose?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Lumbalpunktion"
+      },
+      {
+        "key": null,
+        "text": "Craniale Magnetresonanztomografie"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2023-09",
+    "examAppearances": [
+      "2023-09"
+    ],
+    "citations": [
+      249,
+      250,
+      251
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 58,
+    "topic": "Restless-Legs Syndrom",
+    "type": "conceptual_question",
+    "prompt": "Restless-Legs-Syndrom?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Bestimmung der Vitamin B12- und Eisenspiegel im Blut"
+      },
+      {
+        "key": null,
+        "text": "Bestimmung der Nierenretentionsparameter im Blut"
+      },
+      {
+        "key": null,
+        "text": "Therapieversuch mit einer dopaminergen Substanz**"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2023-06",
+    "examAppearances": [
+      "2023-06"
+    ],
+    "citations": [
+      125
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 111,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "32-j. F., v. einer Woche eine schubförmige Multiple Sklerose. Regelmäßigen und wiederkehrenden Kontrolluntersuchungen?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Klinisch neurologische Untersuchungen"
+      },
+      {
+        "key": null,
+        "text": "MRT Untersuchungen (Magnetresonanztomografie)"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2023-06",
+    "examAppearances": [
+      "2023-06"
+    ],
+    "citations": [
+      252,
+      253,
+      254
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 44,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "69-j. P., V.a. Morbus Parkinson, DAT-Scan (1231-FP-CIT SPECT): li. dopaminerge Degeneration, beginnen Levodopatherapie mit Madopar® (100 mg Levodopa/25 mq Benserazid) 3x/d, 10 Tage später wieder vorstellig, beschuldigt falsches Medikament verordnet, NW unerträglich?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Madopar® sollte wegen initialer Nausea einschleichend begonnen und in den ersten Tagen mit einem Antiemetikum kombiniert werden."
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2022-11",
+    "examAppearances": [
+      "2022-11"
+    ],
+    "citations": [
+      95,
+      96,
+      97
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 97,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "22-j. F., Gefühlsstörung (Kribbeln) beiden unteren Extremitäten, binnen 48 Stunden von Füßen bis zu Leisten ausgebreitet, Gefühl Blase nicht mehr richtig entleeren. DD?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Multiple Sklerose"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2022-11",
+    "examAppearances": [
+      "2022-11"
+    ],
+    "citations": [
+      215,
+      216,
+      217
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 98,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "35-j. F., MS, seit 3 Jahren regelmäßig jährlich zu zwei Schüben mit spastischen Paraparese:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Schubförmig remittierende MS"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2022-11",
+    "examAppearances": [
+      "2022-11"
+    ],
+    "citations": [
+      218
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 74,
+    "topic": "Essentiellen Tremor",
+    "type": "case_vignette",
+    "prompt": "38-j. F., bilateraler symmetrischer Haltetremor Hände ca. 10 Hz, Amplitude v ca. einem Zentimeter?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Essentieller Tremor"
+      },
+      {
+        "key": null,
+        "text": "Verstärkter physiologischer Tremor"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2022-09",
+    "examAppearances": [
+      "2022-09"
+    ],
+    "citations": [
+      162,
+      163,
+      164
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 51,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Wirkverlust der L-Dopa Therapie (massives wearing-off)?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Tiefe Hirnstimulation"
+      },
+      {
+        "key": "B",
+        "text": "Adaptierung der Kombination von L-Dopa und Dopa-Agonisten"
+      }
+    ],
+    "mode": "mcq_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2022-06",
+    "examAppearances": [
+      "2022-06"
+    ],
+    "citations": [
+      109,
+      110,
+      111
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 10,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Parkinsonsyndrom:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Rigide Tonuserhöhung rechts"
+      },
+      {
+        "key": null,
+        "text": "Angedeutetes Maskengesicht"
+      },
+      {
+        "key": null,
+        "text": "Mangelndes Mitbewegen der rechten oberen Extremität beim Gehen"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2021-11",
+    "examAppearances": [
+      "2021-11"
+    ],
+    "citations": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 75,
+    "topic": "Essentiellen Tremor",
+    "type": "case_vignette",
+    "prompt": "25-j. P, störenden Zittern, bei Aufregung und Öffentlichkeit, v.a. beim Restaurantbesuch störend, weder in Ruhe noch im Halteversuch oder Fingernaseversuch ein Tremor?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Verstärkter physiologischer Tremor"
+      }
+    ],
+    "mode": "mcq_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2021-11",
+    "examAppearances": [
+      "2021-11"
+    ],
+    "citations": [
+      165,
+      166
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 24,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "66-j. de novo Parkinsonpatient, mangelndes Mitschwingen rechten Arms beim Gehen. Verdachtdiagnose unterstützt durch:",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Einen angedeuteten Rigor rechtsseitig bei kontralateraler Bewegungsaktivierung"
+      }
+    ],
+    "mode": "mcq_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2021-09",
+    "examAppearances": [
+      "2021-09"
+    ],
+    "citations": [
+      63,
+      64
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 26,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Parkinsonsyndrom vom Äquivalenztyp:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Fehlendes Mitschwingen der Arme beim Gehen"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2021-09",
+    "examAppearances": [
+      "2021-09"
+    ],
+    "citations": [
+      66,
+      67
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 38,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Bilaterales Parkinsonsyndrom Rigor/Akinese Dominanztyp. Bestätigt durch beta-CIT SPECT und:",
+    "answers": [
+      {
+        "key": null,
+        "text": "L-DOPA Test"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2021-09",
+    "examAppearances": [
+      "2021-09"
+    ],
+    "citations": [
+      83
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 48,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Wirkungsverlust der Dopa-Therapie (wearing off) und Psychose?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Dyskinesie"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2021-09",
+    "examAppearances": [
+      "2021-09"
+    ],
+    "citations": [
+      104
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 96,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "37-j. MS-Patientin, Blasenstörung, Harnlassen, wenn nötig zurückzuhalten, Theater immer beim Ausgang sitzen, längere Autofahrten großes Problem?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Urgeinkontinenz"
+      }
+    ],
+    "mode": "mcq_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2021-09",
+    "examAppearances": [
+      "2021-09"
+    ],
+    "citations": [
+      214
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 106,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Multiple Sklerose. Erste Maßnahme?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Schädel MR"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2021-09",
+    "examAppearances": [
+      "2021-09"
+    ],
+    "citations": [
+      241
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 22,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "57-j. P., seit ca. 3 Jahren reduzierte Geruchswahrnehmung, seit Jahr gedrückte Stimmung, seit 2-3 Monaten Zittern linken Hand, linke Schulter Schmerzen, seit über 5 Jahren nachts im Schlaf redet, gelegentlich mit Beinen strampelt, Diagnose: Morbus Parkinson. Symptome als untypisch und sollte daher weiter abgeklärt werden?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Keines der oben genannten"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2021-06",
+    "examAppearances": [
+      "2021-06"
+    ],
+    "citations": [
+      58,
+      59,
+      60
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 59,
+    "topic": "Restless-Legs Syndrom",
+    "type": "case_vignette",
+    "prompt": "54-j. F., seit Jahren an Missempfindungen in Beinen, täglich und hauptsächlich abends bzw. nachts sensible Missempfindungen an Beinen, mit Bewegungsdrang verbunden, bei körperlicher Bewegung bessern Beschwerden, in Ruhe nehmen wieder. Diagnostik?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Eisen- und Ferritinspiegel im Blut"
+      },
+      {
+        "key": null,
+        "text": "Vitamin B12-Spiegel im Blut"
+      },
+      {
+        "key": null,
+        "text": "Polysomnografie"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2021-06",
+    "examAppearances": [
+      "2021-06"
+    ],
+    "citations": [
+      126,
+      127,
+      128,
+      129,
+      130,
+      131
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 32,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "63-j. F., seit halben Jahr Ruhetremor I. Hand, Stricken nicht mehr, Bewegungen nicht richtig\" ausführen, Schrift unleserlich, Obstipation, Depression, seit 4 Jahren mit SSRI behandelt?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Idiopathisches Parkinsonsyndrom"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2020-11",
+    "examAppearances": [
+      "2020-11"
+    ],
+    "citations": [
+      75
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 78,
+    "topic": "Morbus Wilson",
+    "type": "case_vignette",
+    "prompt": "41-j. P., Bewegungsarmut, Rigor linke Handgelenk, Ruhetremor, Bradykinese, erstarrte mimische Muskulatur. DD?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Morbus Wilson"
+      },
+      {
+        "key": null,
+        "text": "Juveniles idiopathisches Parkinsonsyndrom"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2020-11",
+    "examAppearances": [
+      "2020-11"
+    ],
+    "citations": [
+      171,
+      172,
+      173
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 34,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "62-j. F., Bewegungsstörungen, hypokinetisch-rigides Syndrom, positive Pyramidenbahnzeichen, Kleinhirnfunktionsstörung?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Atypisches Parkinsonsyndrom"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2020-09",
+    "examAppearances": [
+      "2020-09"
+    ],
+    "citations": [
+      77
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 100,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "26-j. F. Adele B., Polizeischülerin, 2-jährigen Krankengeschichte, v. einem Jahr Sehstörung re. Auge Verschwommen-Sehen, spontan zurückbilden nach wenigen Tagen, v. 2 Tagen Gefühlsstörung rechten Bein, bis dato nicht vollständig zurückbildete. DD?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Multiple Sklerose"
+      },
+      {
+        "key": null,
+        "text": "Neuromyelitis Optica Spektrum Erkrankung"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2020-09",
+    "examAppearances": [
+      "2020-09"
+    ],
+    "citations": [
+      221,
+      222,
+      223,
+      224
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 4,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Idiopathischen Parkinsonsyndrom:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Asymmetrische Tonuserhöhung"
+      },
+      {
+        "key": null,
+        "text": "Zähen, geschwindigkeits- und winkelunabhängigen Widerstand in der Tonusprüfung"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2020-07",
+    "examAppearances": [
+      "2020-07"
+    ],
+    "citations": [
+      15,
+      16
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 15,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "64-j. P., seit 5 Jahren Parkinson-Syndrom, Zittern r. Hand in Ruhe, verlangsamte Gehgeschwindigkeit?",
+    "answers": [
+      {
+        "key": "B",
+        "text": "Vermindertes Ansprechen auf Medikamente"
+      },
+      {
+        "key": "C",
+        "text": "Demenz"
+      }
+    ],
+    "mode": "mcq_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2020-07",
+    "examAppearances": [
+      "2020-07"
+    ],
+    "citations": [
+      40,
+      41,
+      42,
+      43
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 72,
+    "topic": "Essentiellen Tremor",
+    "type": "case_vignette",
+    "prompt": "67-j. P., Zittern der Hände seit Jahren, Vater ebenfalls gezittert, trinkt manchmal Alkohol: Zittern positiv beeinflussen, Haltetremor beidseits (kein Ruhetremor)?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Essentieller Tremor"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2020-07",
+    "examAppearances": [
+      "2020-07"
+    ],
+    "citations": [
+      157,
+      158
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 116,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "34-j. F., bilaterale Opticus-Neuritis, langstreckige zervikale transverse Myelitis (RM). AK-Diagnostik?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Antikörper gegen Aquaporin 4"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2020-07",
+    "examAppearances": [
+      "2020-07"
+    ],
+    "citations": [
+      264
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 73,
+    "topic": "Essentiellen Tremor",
+    "type": "case_vignette",
+    "prompt": "65-j. F., Zittern beide Hände, störe vielen Tätigkeiten täglichen Lebens, wie Trinken aus Glas, Schneiden Speisen, Lesen Zeitung, Haltetremor beiden oberen Extremitäten?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Essentieller Tremor"
+      },
+      {
+        "key": null,
+        "text": "Verstärkter physiologischer Tremor"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2020-02",
+    "examAppearances": [
+      "2020-02"
+    ],
+    "citations": [
+      159,
+      160,
+      161
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 79,
+    "topic": "Morbus Wilson",
+    "type": "case_vignette",
+    "prompt": "35-j. P, seit 5 Jahren progrediente Bradykinese, Rigor und Tremor?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Morbus Wilson"
+      },
+      {
+        "key": null,
+        "text": "Juveniles Parkinsonsyndrom"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2019-11",
+    "examAppearances": [
+      "2019-11"
+    ],
+    "citations": [
+      174,
+      175
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 13,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Atypische Parkinsonsyndrom?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Frühe Stürze"
+      },
+      {
+        "key": null,
+        "text": "Frühe Demenz"
+      },
+      {
+        "key": null,
+        "text": "Frühe, schwere autonome Dysfunktion"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2019-09",
+    "examAppearances": [
+      "2019-09"
+    ],
+    "citations": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 35,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "71-j. P., seit 6 Monaten Ruhetremor, Bradykinese, Rigor, positive Pyramidenbahnzeichen, symmetrisch, Gleichgewichtsdefizit, häufig gestürzt?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Atypisches Parkinsonsyndrom"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2019-06",
+    "examAppearances": [
+      "2019-06"
+    ],
+    "citations": [
+      78,
+      79
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 31,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "74-j. P., idiopathischem Parkinsonsyndrom, nicht weitergehen, fühle am Boden kleben bleiben\", durch enge Türen gehen?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Freezing"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2019-02",
+    "examAppearances": [
+      "2019-02"
+    ],
+    "citations": [
+      74
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 33,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "69-j. F., seit 6 Monaten häufige Stürze, rascher kognitiver Abbau\", akinetisch-rigides Syndrom (ohne Tremor), beeinträchtigte kognitive Leistungen, sakkadierte Blickfolgen, vertikale Blicklähmung?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Atypisches Parkinsonsyndrom"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2019-02",
+    "examAppearances": [
+      "2019-02"
+    ],
+    "citations": [
+      76
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 66,
+    "topic": "Essentiellen Tremor",
+    "type": "case_vignette",
+    "prompt": "34-j. F, trinken aus Glas, insbesondere stressigen Situationen\", oft nur mit bds Händen, n. Genuss v. Alkohol bessern?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Essentieller Tremor"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2019-02",
+    "examAppearances": [
+      "2019-02"
+    ],
+    "citations": [
+      148,
+      149
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 6,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Morbus Parkinson:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Pillendreher-Tremor"
+      },
+      {
+        "key": null,
+        "text": "Rigid-akinetisches (hypokinetisches) Syndrom"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2018-11",
+    "examAppearances": [
+      "2018-11"
+    ],
+    "citations": [
+      19,
+      20
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 94,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Multiplen Sklerose?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Fatigue"
+      },
+      {
+        "key": null,
+        "text": "Neuritis N. optici"
+      },
+      {
+        "key": null,
+        "text": "Urge- und Dranginkontinenz"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2018-11",
+    "examAppearances": [
+      "2018-11"
+    ],
+    "citations": [
+      209,
+      210,
+      211,
+      212
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 3,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "72-j. F., V.a. Parkinson- Syndrom\"?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Tremor"
+      },
+      {
+        "key": null,
+        "text": "Bradykinese oder Akinese"
+      },
+      {
+        "key": null,
+        "text": "Posturale Instabilität"
+      },
+      {
+        "key": null,
+        "text": "(TRAP): Tremor, Rigor, Akinesie, Posturale Instabilität"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2018-09",
+    "examAppearances": [
+      "2018-09"
+    ],
+    "citations": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 60,
+    "topic": "Restless-Legs Syndrom",
+    "type": "conceptual_question",
+    "prompt": "Behandlung des Restless-Legs-Syndroms?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Opiate"
+      },
+      {
+        "key": null,
+        "text": "Alpha2-Delta-Liganden"
+      },
+      {
+        "key": null,
+        "text": "Dopaminagonisten"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2018-09",
+    "examAppearances": [
+      "2018-09"
+    ],
+    "citations": [
+      132,
+      133,
+      134
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 64,
+    "topic": "Essentiellen Tremor",
+    "type": "case_vignette",
+    "prompt": "45-. F., essentiellen Tremor?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Bessert sich das Zittern nach Alkoholzufuhr?"
+      },
+      {
+        "key": null,
+        "text": "Zittert in der Blutsverwandtschaft außer Ihnen noch jemand?"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2018-09",
+    "examAppearances": [
+      "2018-09"
+    ],
+    "citations": [
+      144,
+      145,
+      146
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 101,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "28-j. Frau V., v. 2 Jahren Verschwommen-Sehen\" li. Auge, T2-Hyperintensität re. Sehnerv sowie 2 weitere Signalalterationen periventrikulär re. und juxtacortical li.. DD?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Schubförmige Multiple Sklerose"
+      },
+      {
+        "key": null,
+        "text": "Neuromyelitis-optica-Spektrum Erkrankung"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2018-09",
+    "examAppearances": [
+      "2018-09"
+    ],
+    "citations": [
+      225,
+      226,
+      227,
+      228
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 118,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Medikamente bei hochaktiv Verlaufsform schubförmig Multiplen Sklerose:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Natalizumab"
+      },
+      {
+        "key": null,
+        "text": "Alemtuzumab/Rituximab"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2018-09",
+    "examAppearances": [
+      "2018-09"
+    ],
+    "citations": [
+      267,
+      268
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 5,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Idiopathisch Parkinsonsyndrom:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Asymmetrischer Beginn"
+      },
+      {
+        "key": null,
+        "text": "Fehlen sehr früher autonomer Störungen"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2018-06",
+    "examAppearances": [
+      "2018-06"
+    ],
+    "citations": [
+      17,
+      18
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 54,
+    "topic": "Restless-Legs Syndrom",
+    "type": "case_vignette",
+    "prompt": "50-j. F., unangenehme Gefühle in Beinen, deutlicher Zunahme abends und nachts, Einschlafproblemen leid, Bewegung Symptomatik bessern?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Restless Legs"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2018-06",
+    "examAppearances": [
+      "2018-06"
+    ],
+    "citations": [
+      117,
+      118
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 84,
+    "topic": "Morbus Wilson",
+    "type": "case_vignette",
+    "prompt": "60-j. M., seit 1 Jahr krampfartiges Verziehen\" seines Halses bzw. Kopfes z. rechten Seite, Schiefhaltung durch Geste antagoniste\" vorübergehend unterbrechbar?",
+    "answers": [
+      {
+        "key": null,
+        "text": "MRT-Untersuchung des Schädels"
+      },
+      {
+        "key": null,
+        "text": "Ausschluss eines Morbus Wilson (V.a. Zervikale Dystonie)"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2018-06",
+    "examAppearances": [
+      "2018-06"
+    ],
+    "citations": [
+      186,
+      187,
+      188
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 85,
+    "topic": "Morbus Wilson",
+    "type": "conceptual_question",
+    "prompt": "Therapie bei Morbus Wilson?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Lebertransplantation"
+      },
+      {
+        "key": null,
+        "text": "Gabe von D-Penicillamin zur Erhöhung der Kupferausscheidung"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2018-06",
+    "examAppearances": [
+      "2018-06"
+    ],
+    "citations": [
+      189,
+      190
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 50,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Komplikationen der L-Dopa Langzeittherapie?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Dystonien"
+      },
+      {
+        "key": null,
+        "text": "Psychose"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 2,
+    "yield": 1,
+    "lastSeen": "2016-07",
+    "examAppearances": [
+      "2016-07"
+    ],
+    "citations": [
+      106,
+      107,
+      108
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 19,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Genetik Morbus Parkinson?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Patienten mit einem frühen Krankheitsbeginn (<20-30a) zeigen häufig rezessive Form der Vererbung."
+      },
+      {
+        "key": null,
+        "text": "In den Genen LRRK2 und alpha-Synuklein sind Varianten beschrieben, die das Risiko an M. Parkinson zu erkranken erheblich erhöhen (Penetranz über 50%)."
+      },
+      {
+        "key": null,
+        "text": "In den Genen LRRK2 und alpha-Synuklein sind Varianten beschrieben, die das Risiko an M. Parkinson zu erkranken minimal erhöhen (Odds ratio 1-2)."
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2014-07",
+    "examAppearances": [
+      "2014-07"
+    ],
+    "citations": [
+      49,
+      50,
+      51,
+      52
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 30,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "P., Feinmotorikstörung linke OE Extremität, links OE und UE Extremität Rigor, rechts Tonus normal?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Es besteht ein Hemiparkinsonsyndrom links."
+      }
+    ],
+    "mode": "mcq_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2014-07",
+    "examAppearances": [
+      "2014-07"
+    ],
+    "citations": [
+      72,
+      73
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 83,
+    "topic": "Morbus Wilson",
+    "type": "conceptual_question",
+    "prompt": "Morbus Wilson?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Leberbiopsie"
+      },
+      {
+        "key": null,
+        "text": "Spaltlampenuntersuchung"
+      },
+      {
+        "key": null,
+        "text": "Erniedrigte Konzentration von Ceruloplasmin im Serum"
+      }
+    ],
+    "mode": "open_multi",
+    "expectedCount": 3,
+    "yield": 1,
+    "lastSeen": "2014-07",
+    "examAppearances": [
+      "2014-07"
+    ],
+    "citations": [
+      182,
+      183,
+      184,
+      185
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 119,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "35-j. F., schubförmige MS, Schub-frequenz von 2 pro Jahr, letzten 4 Jahren neu aufgetretenen hochgradigen spastischen Paraparese, großen kontrastmittelaufnehmenden Herd in Höhe Th5?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Methylprednisolon"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2014-07",
+    "examAppearances": [
+      "2014-07"
+    ],
+    "citations": [
+      269,
+      270
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 55,
+    "topic": "Restless-Legs Syndrom",
+    "type": "case_vignette",
+    "prompt": "58-j. F., Einschlafstörungen, unangenehmen Empfindungen Beine, durch Herumgehen gebessert, Gabe Dopamin-Agonisten Ropinirol Besserung?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Restless Legs Syndrom"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2013-07",
+    "examAppearances": [
+      "2013-07"
+    ],
+    "citations": [
+      119,
+      120
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 52,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Parkinson-Syndroms. Initiale Medikation?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Dopaminagonisten"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2012-09",
+    "examAppearances": [
+      "2012-09"
+    ],
+    "citations": [
+      112
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 28,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "56-j. M., Parkinson-Syndroms, geringer Rigor linken oberen Extremität, geringe Dysdiadochokinese links, mangelnd Mitbewegen link Arm beim Gehen?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Hemiparkinson-Syndrom vom Äquivalenztyp"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2012-06",
+    "examAppearances": [
+      "2012-06"
+    ],
+    "citations": [
+      69,
+      70
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 114,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Multiple Sklerose. Lumbalpunktat?",
+    "answers": [
+      {
+        "key": "D",
+        "text": "18/3 Zellen und oligoklonale Banden."
+      }
+    ],
+    "mode": "mcq_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2012-06",
+    "examAppearances": [
+      "2012-06"
+    ],
+    "citations": [
+      259,
+      260
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 41,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Jünger Parkinsonpatienten als Ersteinstellung Dopamin-Agonisten statt L-Dopa-Präparate:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Studien ein späteres Auftreten von Dystonien und Dyskinesien zeigen."
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2009-09",
+    "examAppearances": [
+      "2009-09"
+    ],
+    "citations": [
+      91
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 90,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Multiple Sklerose:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Litten Sie jemals unter vorübergehender Ungeschicklichkeit oder Sehstörungen?"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2009-09",
+    "examAppearances": [
+      "2009-09"
+    ],
+    "citations": [
+      199,
+      200
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 95,
+    "topic": "Multiple Sklerose",
+    "type": "case_vignette",
+    "prompt": "37-j. MS-Patientin, Blasenstörung. Als:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Imperativer Harndrang"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2009-09",
+    "examAppearances": [
+      "2009-09"
+    ],
+    "citations": [
+      213
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 23,
+    "topic": "Morbus Parkinson",
+    "type": "case_vignette",
+    "prompt": "Parkinsonpatientin, rechts betont an oberen Extremitäten Rigor bei kontralateraler Bewegungsaktivierung. Wodurch Diagnose unterstützt?",
+    "answers": [
+      {
+        "key": null,
+        "text": "Vermindertes Mitschwingen der Arme beim Gehen"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2009-06",
+    "examAppearances": [
+      "2009-06"
+    ],
+    "citations": [
+      61,
+      62
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 68,
+    "topic": "Essentiellen Tremor",
+    "type": "conceptual_question",
+    "prompt": "Essentiellen Tremors?",
+    "answers": [
+      {
+        "key": null,
+        "text": "„Verschütten Sie die Suppe, wenn Sie den Löffel zum Mund führen?\""
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2009-06",
+    "examAppearances": [
+      "2009-06"
+    ],
+    "citations": [
+      151,
+      152
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 113,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Schubförmig Multiplen Sklerose. Bestätigung durch:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Oligoklonale Banden und periventrikuläre MR-Herde"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2009-06",
+    "examAppearances": [
+      "2009-06"
+    ],
+    "citations": [
+      257,
+      258
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 47,
+    "topic": "Morbus Parkinson",
+    "type": "conceptual_question",
+    "prompt": "Wirkungsverlust Dopa-Therapie (wearing off), Dyskinesien. Maßnahme Verbesserung Symptome:",
+    "answers": [
+      {
+        "key": null,
+        "text": "L-Dopa öfter am Tag zu geben."
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": "2007-09",
+    "examAppearances": [
+      "2007-09"
+    ],
+    "citations": [
+      103
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  },
+  {
+    "id": 107,
+    "topic": "Multiple Sklerose",
+    "type": "conceptual_question",
+    "prompt": "Multiplen Sklerose:",
+    "answers": [
+      {
+        "key": null,
+        "text": "Liquoruntersuchung und MRI"
+      }
+    ],
+    "mode": "open_single",
+    "expectedCount": 1,
+    "yield": 1,
+    "lastSeen": null,
+    "examAppearances": [],
+    "citations": [
+      242,
+      243
+    ],
+    "hasMedia": false,
+    "mediaUrl": null
+  }
+]
